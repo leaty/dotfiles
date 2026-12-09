@@ -1,7 +1,7 @@
 local iter = require("lib.iter")
 local map = iter.map
 local filter = iter.filter
-local hypr = {}
+local hypr = { window = {} }
 
 function hypr.setup(spec)
 	hl.config(spec.config)
@@ -89,6 +89,18 @@ end
 
 function hypr.reloadable(app)
 	return type(app) == 'table' and app[2].reload == true
+end
+
+-- Dispose of window (try close, then kill)
+function hypr.window.dispose(w)
+	w = w or hl.get_active_window() if not w then return end
+
+	if table.contains(w.tags, 'close') then
+		hl.dispatch(hl.dsp.window.kill({ window = w }))
+	else
+		hl.dispatch(hl.dsp.window.tag({ window = w, tag = '+close' }))
+		hl.dispatch(hl.dsp.window.close({ window = w }))
+	end
 end
 
 return hypr
