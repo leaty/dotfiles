@@ -25,7 +25,7 @@ return {
 		-- Shadow
 		{ match = window.ueberzugpp, no_shadow = true },
 
-		-- Assign 
+		-- Assign
 		{ match = window.vesktop, workspace = workspace.chat.id .. ' silent' },
 
 		-- Tear
