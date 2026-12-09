@@ -11,4 +11,14 @@ function table.merge(...)
 	return r
 end
 
+function table.contains(t, v)
+	for _, tv in ipairs(t) do
+		if tv == v then
+			return true
+		end
+	end
+
+	return false
+end
+
 return table
