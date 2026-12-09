@@ -1,3 +1,5 @@
+local hypr = require('lib.hypr')
+
 return {
 	-- Focus
 	['SUPER + H'] = hl.dsp.focus { direction = 'left' },
@@ -13,7 +15,7 @@ return {
 
 	-- State
 	['SUPER + F'] = hl.dsp.window.fullscreen(),
-	['SUPER + SHIFT + Q'] = hl.dsp.window.kill(),
+	['SUPER + SHIFT + Q'] = hypr.window.dispose,
 	['SUPER + SHIFT + SPACE'] = hl.dsp.window.float(),
 
 	-- Mouse
