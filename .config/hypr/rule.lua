@@ -28,6 +28,9 @@ return {
 		-- Assign 
 		{ match = window.vesktop, workspace = workspace.chat.id .. ' silent' },
 
+		-- Tear
+		{ match = window.game.cs, immediate = true },
+
 		-- Overrides
 		{ match = window.all, suppress_event = 'maximize' },
 		{ match = window.twitch, opacity = 1.0 },

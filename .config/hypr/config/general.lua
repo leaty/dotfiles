@@ -1,6 +1,6 @@
 return {
 	layout = 'dwindle',
-	allow_tearing = false,
+	allow_tearing = true,
 	no_focus_fallback = true,
 	gaps_in = 15,
 	gaps_out = { top = 20, right = 30, bottom = 30, left = 30 },
