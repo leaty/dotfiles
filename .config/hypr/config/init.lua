@@ -4,6 +4,7 @@ return {
 	input = require('config.input'),
 	binds = require('config.binds'),
 	misc = require('config.misc'),
+	render = require('config.render'),
 	ecosystem = require('config.ecosystem'),
 	decoration = require('config.decoration'),
 	animations = require('config.animations'),
