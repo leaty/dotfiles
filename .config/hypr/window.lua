@@ -14,4 +14,7 @@ return {
 	nautilus = { class = 'org.gnome.Nautilus' },
 	monitor = { class = 'org.gnome.SystemMonitor' },
 	ueberzugpp = { class = '^(ueberzugpp_)(.*)$' },
+	game = {
+		cs = { class = '^(cs2|csgo_linux64|cstrike_linux64|hl_linux)$' },
+	},
 }
